@@ -3,83 +3,246 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>あなたの名前 | Profile</title>
-  <meta name="description" content="あなたの名前のプロフィールサイト">
+  <title>佐藤 大地 | Daichi Sato</title>
+  <meta name="description" content="佐藤 大地（Daichi Sato）のプロフィールサイト">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="img/favicon.png">
+  <link rel="canonical" href="https://sato-daichi.github.io/">
+  <link rel="alternate" hreflang="ja" href="https://sato-daichi.github.io/">
+  <link rel="alternate" hreflang="en" href="https://sato-daichi.github.io/en/">
+  <link rel="alternate" hreflang="x-default" href="https://sato-daichi.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="佐藤 大地 | Daichi Sato">
+  <meta property="og:title" content="佐藤 大地 | Daichi Sato">
+  <meta property="og:description" content="佐藤 大地（Daichi Sato）のプロフィールサイト">
+  <meta property="og:url" content="https://sato-daichi.github.io/">
+  <meta property="og:image" content="https://sato-daichi.github.io/img/profile.jpg">
+  <meta property="og:image:width" content="480">
+  <meta property="og:image:height" content="480">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="top">
   <a class="skip" href="#content">本文へスキップ</a>
 
-  <header id="top">
-    <h1>あなたの名前 <small>Your Name</small></h1>
-    <nav>
-      <a href="#career">経歴</a>
-      <a href="#works">実績</a>
-      <a href="#articles">記事</a>
-      <a href="#skills">スキル</a>
-      <a href="#links">リンク</a>
-    </nav>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="wordmark" href="#top">佐藤 大地 <span>DAICHI SATO</span></a>
+      <nav class="site-nav" aria-label="メインナビゲーション">
+        <a href="#career">経歴</a>
+        <a href="#research">研究</a>
+        <a href="#competitions">機械学習コンペ</a>
+        <a href="#articles">執筆記事</a>
+        <a href="#skills">スキル</a>
+        <a href="#links">リンク</a>
+      </nav>
+      <a class="lang-switch" href="en/" lang="en" hreflang="en"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>English</a>
+    </div>
   </header>
 
   <main id="content">
     <section class="intro">
-      <img src="img/profile.jpg" alt="プロフィール写真" width="160" height="160">
+      <img src="img/profile.jpg" alt="佐藤 大地の写真" width="160" height="160">
       <div>
-        <p>所属・職種をここに書く(例: ○○株式会社 エンジニア)</p>
-        <p>得意分野・関心(例: Webアプリ開発 / インフラ)</p>
+        <h1>佐藤 大地 <small>Daichi Sato</small></h1>
+        <p class="role">株式会社 Preferred Networks / AI エンジニア</p>
+        <p class="lead">専門: 機械学習</p>
       </div>
     </section>
 
     <section id="career">
-      <h2>経歴</h2>
+      <h2>経歴 <span class="en">Career</span></h2>
       <h3>学歴</h3>
-      <ul>
-        <li><span class="date">20XX.04 - 20XX.03</span> ○○大学 ○○学部</li>
+      <ul class="timeline">
+        <li><span class="date">2024.04 - 2026.03</span>東京大学大学院 情報理工学系研究科 創造情報学専攻 <a href="https://www.nlab.ci.i.u-tokyo.ac.jp/">中山研究室</a><span class="note">修士論文: 日本語VLM向けのベンチマークデータセットの開発</span></li>
+        <li><span class="date">2022.04 - 2024.03</span>東京大学 工学部 システム創成学科 知能社会システムコース <a href="https://kato-nakamura-yasukawa-lab.jp/">加藤・中村・安川研究室</a><span class="note">卒業論文: 化石画像を入力とする画像認識モデルの開発</span></li>
+        <li><span class="date">2020.04 - 2022.03</span>東京大学 理科一類</li>
       </ul>
       <h3>職歴・インターン</h3>
-      <ul>
-        <li><span class="date">20XX.04 - 現在</span> ○○株式会社</li>
+      <ul class="timeline">
+        <li><span class="date">2026.04 - 現在</span><a href="https://www.preferred.jp/ja/">株式会社 Preferred Networks</a><span class="note">AI エンジニア</span></li>
+        <li><span class="date">2024.08 - 2024.09</span><a href="https://www.preferred.jp/ja/">株式会社 Preferred Networks</a><span class="note">夏季インターン（4 週間のグループ開発コース）</span></li>
+        <li><span class="date">2023.11 - 2026.03</span><a href="https://epicai.co.jp/">株式会社 EpicAI</a><span class="note">AI エンジニア・PM</span></li>
+        <li><span class="date">2023.09 - 2024.02</span><a href="https://aww.tokyo/">株式会社 Aww</a><span class="note">AI エンジニア</span></li>
+        <li><span class="date">2023.03 - 2026.03</span><a href="https://matsuo-institute.com/">株式会社 松尾研究所</a><span class="note">AI エンジニア・PM</span></li>
+        <li><span class="date">2022.06 - 2024.03</span><a href="https://datascience.co.jp/">株式会社 データサイエンス研究所</a><span class="note">データサイエンス講師</span></li>
+        <li><span class="date">2022.01 - 2022.12</span>株式会社 IZA（現 <a href="https://www.scaledata.jp/">株式会社 ScaleData</a>）<span class="note">Web 開発エンジニア</span></li>
       </ul>
     </section>
 
-    <section id="works">
-      <h2>実績</h2>
+    <section id="research">
+      <h2>研究 <span class="en">Research</span></h2>
+      <h3>論文・発表</h3>
+      <div class="cards">
+        <div class="card">
+          <p><a href="https://doi.org/10.1145/3767308.3837710">LAVA Grand Challenge 2026: Grounded Multi-Page Document Question Answering in Japanese and Vietnamese</a></p>
+          <p class="meta">Takara Taniguchi, Kaito Baba, <strong>Daichi Sato</strong>, Duc Minh Vo, Duc-Tuan Luu, Khan Md. Anwarus Salam, Hideki Nakayama<br>ACM Multimedia 2026</p>
+        </div>
+        <div class="card">
+          <p><a href="https://doi.org/10.11517/pjsai.JSAI2026.0_4YinB12">日本語対応LLMに対するプロンプトインジェクション防御モデルの構築と課題</a></p>
+          <p class="meta">和田 幸志郎, <strong>佐藤 大地</strong>, 横山 敬一<br>2026 年度 人工知能学会全国大会（JSAI 2026）</p>
+          <p class="award">全国大会優秀賞（ポスターセッション発表部門）</p>
+        </div>
+        <div class="card">
+          <p><a href="https://doi.org/10.1145/3746027.3761994">LAVA Grand Challenge 2025: Benchmarking Japanese-English Document Understanding with Large Vision-Language Models</a></p>
+          <p class="meta"><strong>Daichi Sato</strong>, Duc Minh Vo, Khan Md. Anwarus Salam, Hidenori Shoji, Yuma Matsuoka, Takara Taniguchi, Kaito Baba, Hideki Nakayama<br>ACM Multimedia 2025</p>
+        </div>
+        <div class="card">
+          <p>LAVA Challenge: Benchmarking Japanese-English Document Understanding with Large Vision-Language Models</p>
+          <p class="meta"><strong>佐藤 大地</strong>, Duc Minh Vo, ほか, 中山 英樹<br>画像の認識・理解シンポジウム（MIRU 2025）</p>
+        </div>
+        <div class="card">
+          <p><a href="https://gakkai-web.net/iee/program/2025/data/html/general/general9.html#S304-A4">機械学習と波形補正を用いたスマートメーター計測値からPV出力と実需要への分離推定</a></p>
+          <p class="meta">高木 洋羽, <strong>佐藤 大地</strong>, 長谷川 貴巨, ほか<br>令和 7 年 電気学会全国大会</p>
+        </div>
+        <div class="card">
+          <p><a href="https://doi.org/10.11517/pjsai.JSAI2024.0_4Xin2109">Character-LLM の評価指標の検討</a></p>
+          <p class="meta">木本 晴久, 人見 雄太, <strong>佐藤 大地</strong>, ほか<br>2024 年度 人工知能学会全国大会（JSAI 2024）</p>
+        </div>
+        <div class="card">
+          <p><a href="https://www.anlp.jp/proceedings/annual_meeting/2024/pdf_dir/P5-9.pdf">Character-LLM 構築のためのキャラクター設定指示</a></p>
+          <p class="meta">人見 雄太, 木本 晴久, <strong>佐藤 大地</strong>, ほか<br>言語処理学会 第 30 回年次大会（NLP 2024）</p>
+        </div>
+      </div>
+      <h3>活動</h3>
       <ul>
-        <li><span class="date">20XX.XX</span> ○○コンテスト 〇位</li>
-        <li><span class="date">20XX.XX</span> ○○勉強会 登壇</li>
+        <li><span class="date">2025 - 2026</span><a href="https://lava-workshop.github.io/">LAVA Workshop / Grand Challenge</a>（ACM Multimedia）オーガナイザー</li>
       </ul>
+    </section>
+
+    <section id="competitions">
+      <h2>機械学習コンペ <span class="en">Competitions</span></h2>
+      <div class="panel-stack">
+        <div class="card panel">
+          <div class="panel__header">
+            <h3 class="panel__title"><a href="https://www.kaggle.com/vseornviap">Kaggle</a></h3>
+            <span class="tier">Competitions Contributor</span>
+            <span class="tally"><span class="medal bronze">銅 × 1</span></span>
+          </div>
+          <ul>
+            <li class="result"><span class="result__title"><a href="https://www.kaggle.com/competitions/asl-signs">Google - Isolated Sign Language Recognition</a></span><span class="medal bronze">銅</span><span class="result__rank">76 / 1,165</span><span class="result__pct">上位 6.6%</span></li>
+          </ul>
+        </div>
+        <div class="card panel">
+          <div class="panel__header">
+            <h3 class="panel__title">SIGNATE</h3>
+            <span class="tier">Expert</span>
+            <span class="tally"><span class="medal silver">銀 × 2</span><span class="medal bronze">銅 × 1</span></span>
+          </div>
+          <ul>
+            <li class="result"><span class="result__title"><a href="https://user.competition.signate.jp/ja/competition/detail/?competition=b0a85a943c4a4919941633ba9cf670e9">SIGNATE Student Cup 2022【予測部門】</a></span><span class="medal silver">銀</span><span class="result__rank">22 / 240</span><span class="result__pct">上位 9.2%</span></li>
+            <li class="result"><span class="result__title"><a href="https://user.competition.signate.jp/ja/competition/detail/?competition=282341991cf54cfcaf0c2eecaebeb0c1">MUFG Data Science Champion Ship</a></span><span class="medal silver">銀</span><span class="result__rank">28 / 147</span><span class="result__pct">上位 19.1%</span></li>
+            <li class="result"><span class="result__title"><a href="https://user.competition.signate.jp/ja/competition/detail/?competition=185307dd91f84884bd0aa2484a360959">SIGNATE Student Cup 2023【モデリング部門】</a></span><span class="medal bronze">銅</span><span class="result__rank">76 / 379</span><span class="result__pct">上位 20.1%</span></li>
+          </ul>
+        </div>
+        <div class="card panel">
+          <div class="panel__header">
+            <h3 class="panel__title">Nishika</h3>
+            <span class="tier">A ランク</span>
+            <span class="tally"><span class="medal gold">金 × 2</span></span>
+          </div>
+          <ul>
+            <li class="result"><span class="result__title">ヘイトスピーチ検出</span><span class="medal gold">金</span><span class="result__rank">8 / 264</span><span class="result__pct">上位 3.1%</span></li>
+            <li class="result"><span class="result__title">睡眠段階の判定 〜"睡眠の深さ"を判別しよう</span><span class="medal gold">金</span><span class="result__rank">8 / 107</span><span class="result__pct">上位 7.5%</span></li>
+          </ul>
+        </div>
+        <div class="card panel">
+          <div class="panel__header">
+            <h3 class="panel__title">その他</h3>
+          </div>
+          <ul>
+            <li class="result"><span class="result__title">松尾研究所 社内コンペ DS Dojo #2</span><span class="result__note">1 位</span></li>
+            <li class="result"><span class="result__title">松尾研究所 社内コンペ DS Dojo #1</span><span class="result__note">2 位</span></li>
+          </ul>
+        </div>
+      </div>
     </section>
 
     <section id="articles">
-      <h2>記事</h2>
-      <ul>
-        <li><a href="https://example.com/">記事タイトル</a></li>
+      <h2>執筆記事 <span class="en">Writing</span></h2>
+      <ul class="article-list">
+        <li><a class="article" href="https://zenn.dev/epicai_techblog/articles/20b78066cac63f">
+          <img class="article__thumb" src="https://res.cloudinary.com/zenn/image/upload/s--jHmWKBzm--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%25E3%2581%25AEOSS%25E7%2589%2588%2520OpenCode%25E3%2581%25AE%25E5%2586%2585%25E9%2583%25A8%25E6%258C%2599%25E5%258B%2595%25E3%2582%2592%25E7%2590%2586%25E8%25A7%25A3%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E4%25BD%2590%25E8%2597%25A4%25E5%25A4%25A7%25E5%259C%25B0%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2I5NTQzMjA5ODkuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:EpicAI%2520Tech%2520Blog%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M4OTU2NjY1ZmEuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" alt="" width="1200" height="630" loading="lazy">
+          <span class="article__body">
+            <span class="article__meta"><span class="article__source">Zenn</span><time datetime="2026-02-25">2026.02.25</time></span>
+            <span class="article__title">Claude CodeのOSS版 OpenCodeの内部挙動を理解する</span>
+          </span>
+        </a></li>
+        <li><a class="article" href="https://zenn.dev/d_sato/articles/b6270d52514702">
+          <img class="article__thumb" src="https://res.cloudinary.com/zenn/image/upload/s--yFxMzVx4--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E4%25B8%25AD%25E5%259B%25BD%25E8%25AA%259E%25E6%2596%2587%25E6%259B%25B8VQA%25E3%2583%2587%25E3%2583%25BC%25E3%2582%25BF%25E3%2582%25BB%25E3%2583%2583%25E3%2583%2588%25E3%2581%25AE%25E7%258F%25BE%25E7%258A%25B6%25E3%2581%25AB%25E3%2581%25A4%25E3%2581%2584%25E3%2581%25A6%25E3%2581%25BE%25E3%2581%25A8%25E3%2582%2581%25E3%2581%25A6%25E3%2581%25BF%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E4%25BD%2590%25E8%2597%25A4%25E5%25A4%25A7%25E5%259C%25B0%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M4OTU2NjY1ZmEuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" alt="" width="1200" height="630" loading="lazy">
+          <span class="article__body">
+            <span class="article__meta"><span class="article__source">Zenn</span><time datetime="2026-02-17">2026.02.17</time></span>
+            <span class="article__title">中国語文書VQAデータセットの現状についてまとめてみた</span>
+          </span>
+        </a></li>
+        <li><a class="article" href="https://zenn.dev/epicai_techblog/articles/175d86a4994a7d">
+          <img class="article__thumb" src="https://res.cloudinary.com/zenn/image/upload/s--LdCQ9-JW--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:Claude%2520Code%25E3%2582%2592%25E4%25BD%25BF%25E3%2581%2584%25E5%2580%2592%25E3%2581%2597%25E3%2581%25A6%25E5%25AE%258C%25E6%2588%2590%25E3%2581%2597%25E3%2581%259F%25E4%25BF%25BA%25E6%25B5%2581%25E3%2581%25AE%25E3%2583%2590%25E3%2583%2583%25E3%2582%25AF%25E3%2582%25A8%25E3%2583%25B3%25E3%2583%2589%25E9%2596%258B%25E7%2599%25BA%25E3%2582%25B9%25E3%2582%25BF%25E3%2582%25A4%25E3%2583%25AB%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E4%25BD%2590%25E8%2597%25A4%25E5%25A4%25A7%25E5%259C%25B0%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2I5NTQzMjA5ODkuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:EpicAI%2520Tech%2520Blog%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M4OTU2NjY1ZmEuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" alt="" width="1200" height="630" loading="lazy">
+          <span class="article__body">
+            <span class="article__meta"><span class="article__source">Zenn</span><time datetime="2025-11-25">2025.11.25</time></span>
+            <span class="article__title">Claude Codeを使い倒して完成した俺流のバックエンド開発スタイル</span>
+          </span>
+        </a></li>
+        <li><a class="article" href="https://zenn.dev/mkj/articles/bfc6c0fe9b599b">
+          <img class="article__thumb" src="https://res.cloudinary.com/zenn/image/upload/s--gb4olKqg--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2580%2590%25E3%2582%25B3%25E3%2583%25B3%25E3%2583%259A%25E4%25BD%2593%25E9%25A8%2593%25E8%25A8%2598%25E3%2580%2591%25E6%259D%25BE%25E5%25B0%25BE%25E7%25A0%2594%25E7%25A9%25B6%25E6%2589%2580%2520%25E7%25A4%25BE%25E5%2586%2585%25E3%2582%25B3%25E3%2583%25B3%25E3%2583%259A%25E3%2580%258CDS%2520Dojo%25E3%2580%258D%25E3%2581%25A71%25E4%25BD%258D%25E3%2581%25A82%25E4%25BD%258D%25E3%2582%2592%25E5%258F%2596%25E3%2581%25A3%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:%25E4%25BD%2590%25E8%2597%25A4%25E5%25A4%25A7%25E5%259C%25B0%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2U2NGM3ZTBkMzIuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/g_south_west%2Ch_34%2Cl_default:og-publication-pro-mark-xcosax%2Cw_34%2Cx_217%2Cy_158/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:%25E6%259D%25BE%25E5%25B0%25BE%25E7%25A0%2594%25E7%25A9%25B6%25E6%2589%2580%25E3%2583%2586%25E3%2583%2583%25E3%2582%25AF%25E3%2583%2596%25E3%2583%25AD%25E3%2582%25B0%2Cx_255%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2M4OTU2NjY1ZmEuanBlZw==%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE" alt="" width="1200" height="630" loading="lazy">
+          <span class="article__body">
+            <span class="article__meta"><span class="article__source">Zenn</span><time datetime="2024-12-04">2024.12.04</time></span>
+            <span class="article__title">【コンペ体験記】松尾研究所 社内コンペ「DS Dojo」で1位と2位を取った話</span>
+          </span>
+        </a></li>
+        <li><a class="article" href="https://qiita.com/d_sato_/items/2f6c553e771f1d05192e">
+          <img class="article__thumb" src="https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYxNzM0ODEwJTJGZjg2ODI5NDUzODAwNTM3Y2FmNmVkMDk1NjE2Y2ZhYjQyZTM4YmUwNCUyRmxhcmdlLnBuZyUzRjE2NjkwODEwOTI_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWIzYjg4NTE2OTVlMGJjNGY0OTYxNzNmYjA5OWQwYmYx%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D6f73794811897f787808a39e8f1f8b57?ixlib=rb-4.1.1&amp;w=1200&amp;fm=jpg&amp;mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU2JUI3JUIxJUU1JUJBJUE2JUU2JThFJUE4JUU1JUFFJTlBJUUzJTgzJUEyJUUzJTgzJTg3JUUzJTgzJUFCJTIwRGVwdGglMjBBbnl0aGluZyUyMHYyJUUzJTgyJTkyJUU4JUE5JUE2JUUzJTgxJTk3JUUzJTgxJUE2JUUzJTgxJUJGJUUzJTgyJThCJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9MDRjNGUxYzdhZGJkY2ZjMGM1ZjIzMTg3NjFmNDIxZmM&amp;mark-x=120&amp;mark-y=112&amp;blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBkX3NhdG9fJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MjEzODliMzBmM2I0ZjU5OTI5YjZmZTk2NjU2NWJmZmQ&amp;blend-x=242&amp;blend-y=480&amp;blend-w=838&amp;blend-h=46&amp;blend-fit=crop&amp;blend-crop=left%2Cbottom&amp;blend-mode=normal&amp;s=d21371bb7fb19925693afaa984f5e022" alt="" width="1200" height="630" loading="lazy">
+          <span class="article__body">
+            <span class="article__meta"><span class="article__source">Qiita</span><time datetime="2024-06-14">2024.06.14</time></span>
+            <span class="article__title">深度推定モデル Depth Anything v2を試してみる</span>
+          </span>
+        </a></li>
+        <li><a class="article" href="https://qiita.com/d_sato_/items/0485af3b0a9271a71c88">
+          <img class="article__thumb" src="https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnMzLWFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkZxaWl0YS1pbWFnZS1zdG9yZSUyRjAlMkYxNzM0ODEwJTJGZjg2ODI5NDUzODAwNTM3Y2FmNmVkMDk1NjE2Y2ZhYjQyZTM4YmUwNCUyRmxhcmdlLnBuZyUzRjE2NjkwODEwOTI_aXhsaWI9cmItNC4xLjEmYXI9MSUzQTEmZml0PWNyb3AmbWFzaz1lbGxpcHNlJmJnPUZGRkZGRiZmbT1wbmczMiZzPWIzYjg4NTE2OTVlMGJjNGY0OTYxNzNmYjA5OWQwYmYx%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Da5cf3730737172358c617225a8795660?ixlib=rb-4.1.1&amp;w=1200&amp;fm=jpg&amp;mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU1JTgwJThCJUU0JUJBJUJBJUU3JTlBJTg0JUUzJTgxJUFCJUU2JTlDJTgwJUUzJTgyJTgyJUUzJTgxJThBJUUzJTgxJTk5JUUzJTgxJTk5JUUzJTgyJTgxJUUzJTgxJUFBRURBJUUzJTgzJTg0JUUzJTgzJUJDJUUzJTgzJUFCJTIwU3dlZXR2aXolRTMlODElQUUlRTQlQkQlQkYlRTMlODElODQlRTYlOTYlQjkmdHh0LWFsaWduPWxlZnQlMkN0b3AmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT01NiZ0eHQtcGFkPTAmcz1hNjQ3YmU0MDc5NjZjNjkyZjcwNTA4YWRkZGNjMjZlMQ&amp;mark-x=120&amp;mark-y=112&amp;blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBkX3NhdG9fJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9Y2RhYjlmNzE0ZGFiNzA3OWRkOWQyMmFjZjliZmRlNWM&amp;blend-x=242&amp;blend-y=480&amp;blend-w=838&amp;blend-h=46&amp;blend-fit=crop&amp;blend-crop=left%2Cbottom&amp;blend-mode=normal&amp;s=205877637231391ce1bf86e318c85d32" alt="" width="1200" height="630" loading="lazy">
+          <span class="article__body">
+            <span class="article__meta"><span class="article__source">Qiita</span><time datetime="2022-12-01">2022.12.01</time></span>
+            <span class="article__title">個人的に最もおすすめなEDAツール Sweetvizの使い方</span>
+          </span>
+        </a></li>
       </ul>
     </section>
 
     <section id="skills">
-      <h2>スキル</h2>
+      <h2>スキル <span class="en">Skills</span></h2>
       <h3>プログラミング言語</h3>
-      <p class="tags"><span>Python</span><span>TypeScript</span></p>
-      <h3>クラウド・開発ツール</h3>
-      <p class="tags"><span>AWS</span><span>Docker</span><span>Git</span></p>
+      <p class="tags"><span>Python</span><span>TypeScript</span><span>JavaScript</span><span>Go</span><span>SQL</span></p>
+      <h3>機械学習で扱うデータ</h3>
+      <p class="tags"><span>テーブルデータ</span><span>時系列データ</span><span>画像・動画</span><span>自然言語</span><span>マルチモーダル</span></p>
+      <h3>機械学習ライブラリ</h3>
+      <p class="tags"><span>NumPy</span><span>pandas</span><span>SciPy</span><span>Matplotlib</span><span>seaborn</span><span>scikit-learn</span><span>LightGBM</span><span>XGBoost</span><span>CatBoost</span><span>SHAP</span><span>PyTorch</span><span>TensorFlow</span><span>Hugging Face</span><span>OpenCV</span><span>Pillow</span><span>LangChain</span><span>OpenAI API</span></p>
+      <h3>Web 開発</h3>
+      <p class="tags"><span>React</span><span>Vite</span><span>NestJS</span><span>FastAPI</span><span>SQLAlchemy</span><span>Streamlit</span><span>Gradio</span></p>
+      <h3>開発環境・クラウド</h3>
+      <p class="tags"><span>Git</span><span>GitHub</span><span>GitHub Actions</span><span>Docker</span><span>mise</span><span>AWS</span><span>Google Cloud</span><span>Azure</span></p>
     </section>
 
     <section id="links">
-      <h2>リンク</h2>
+      <h2>リンク <span class="en">Links</span></h2>
       <ul class="link-list">
-        <li><a href="https://github.com/">GitHub</a></li>
-        <li><a href="https://x.com/">X</a></li>
-        <li><a href="https://zenn.dev/">Zenn</a></li>
+        <li><a href="https://github.com/Sato-Daichi">GitHub</a></li>
+        <li><a href="https://x.com/d__sato_">X</a></li>
+        <li><a href="https://zenn.dev/d_sato">Zenn</a></li>
+        <li><a href="https://qiita.com/d_sato_">Qiita</a></li>
+        <li><a href="https://www.kaggle.com/vseornviap">Kaggle</a></li>
+        <li><a href="https://orcid.org/0009-0007-9194-4021">ORCID</a></li>
       </ul>
     </section>
   </main>
 
   <footer>
-    <nav>
+    <nav aria-label="フッター">
       <a href="#top">ページ上部へ</a>
     </nav>
-    <p>&copy; 2026 あなたの名前</p>
+    <p>&copy; 2026 Daichi Sato</p>
   </footer>
 </body>
 </html>
